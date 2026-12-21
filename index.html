@@ -1,0 +1,35 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Dhaka Metro — by Shoaib</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101925;color:#f4f8f7;font:15px monospace;display:flex;flex-direction:column;height:100dvh;min-height:580px;--g:#5af4b3;--l:#90a6b8}header,nav,section,footer,.row,button{display:flex;align-items:center;gap:10px}header,footer,section{padding:0 3vw}header{height:76px;border-bottom:4px solid #080f19}strong{font:bold 23px monospace;letter-spacing:-1px}small,label{display:block;color:var(--l);font:bold 12px monospace;letter-spacing:1px;text-transform:uppercase}nav{margin-left:auto}button{cursor:pointer;justify-content:center;color:inherit;background:#233448;border:2px solid #394c60;border-bottom:4px solid #070e18;border-radius:6px;height:44px;min-width:44px;font:bold 14px monospace;padding:0 11px;touch-action:manipulation}button:hover,button.on{border-color:var(--g);color:var(--g)}button:active{transform:translateY(2px)}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}canvas{image-rendering:pixelated}main{flex:1;position:relative;overflow:hidden}#world{width:100%;height:100%;position:absolute}#badge,#clock{position:absolute;top:5%;background:#102237ef;padding:11px 15px;border:2px solid #ffffff55;box-shadow:0 3px #11223566;border-radius:5px;font-weight:bold}#badge{left:3%}#clock{right:3%}b,.green{color:var(--g)}#track{padding:24px 4vw 19px;background:#182637;border-block:2px solid #334557;display:flex;justify-content:space-between;position:relative}#track:before,#fill{position:absolute;top:29px;left:4vw;height:4px;background:#495f72;width:92%;content:''}#fill{background:var(--g)}.stop{position:relative;width:14px;height:14px;border:3px solid #708699;background:#172535;border-radius:50%;cursor:pointer}.done{background:var(--g);border-color:var(--g)}.here{outline:2px solid var(--g);outline-offset:4px}.stop span{position:absolute;top:24px;white-space:nowrap;font-size:13px;transform:translateX(-50%);left:50%;color:#c2d1dc}.stop:first-of-type span{left:-5px;transform:none}.stop:last-child span{left:auto;right:-5px;transform:none}#track{height:84px}section{min-height:148px;gap:2vw;justify-content:space-between}#speed{font:bold 50px monospace;letter-spacing:-3px}#meter{height:9px;background:repeating-linear-gradient(90deg,transparent 0 5px,#101925 5px 8px),linear-gradient(90deg,var(--g) var(--v),#34465a var(--v));width:146px}#info{flex:1;border-left:1px solid #34465a;padding-left:2vw}h2{margin:6px 0;font-size:clamp(17px,1.6vw,26px)}#state{font-size:13px;color:var(--g)}#drive button{flex-direction:column;height:78px;min-width:74px;gap:6px}#drive svg{width:24px;height:24px}#drive .go{background:#53e7aa;color:#082b24;border-color:#97ffcf;border-bottom-color:#178763}#drive .red{color:#ff8883;background:#402735;border-color:#80414c;border-bottom-color:#160f1a}footer{border-top:1px solid #273649;height:42px;justify-content:space-between;color:#99afc2;font-size:13px}dialog{background:#152337;color:white;border:2px solid #52677c;border-radius:9px;width:min(500px,94vw)}dialog::backdrop{background:#06101dc9}#list{display:grid;grid-template-columns:1fr 1fr;gap:4px}#list button{font-size:13px;padding:3px}p{line-height:1.65}#close{float:right}
+@media(max-width:1020px){section{flex-wrap:wrap;padding-block:14px;gap:14px}#drive{width:100%}#drive button{flex:1;height:62px;min-width:0;font-size:12px;padding:2px}nav button span,.optional{display:none}#speed{font-size:34px}#meter{width:108px}#info{padding-left:15px}header{height:62px}nav,.row{gap:5px}}
+@media(max-width:660px){strong{font-size:16px}header{gap:5px}header small{font-size:9px}nav button{min-width:30px;padding:4px;height:36px}nav{gap:2px}#logo{width:28px}#track{height:68px;padding-top:18px}#track:before,#fill{top:23px}.stop span{display:none}.stop:first-of-type span,.stop:last-child span{display:block}#clock,#badge{font-size:11px;padding:7px}footer{font-size:11px}#state{font-size:11px}#drive button{font-size:10px}#drive{gap:3px}#drive svg{width:19px}#track{padding-inline:5vw}}
+
+body{background:#091522;--g:#47f2bd;--l:#9db6cc}
+header{background:#101f31;height:68px;border-bottom:2px solid #304966}
+header small{margin-top:3px;color:#70e5c2}nav{gap:6px}
+nav button{border:1px solid #31445b;background:#192c42;height:39px}
+#map{margin-right:8px}#help{margin-left:8px}
+#world{filter:saturate(1.17) contrast(1.035)}
+#badge,#clock{background:#09192eea;border-color:#86b9d576;letter-spacing:.3px}
+#track{height:83px;background:#112238;border-top:2px solid #192e43;border-bottom:1px solid #274058}
+.stop{border-width:2px}.stop.here{background:#fff;box-shadow:0 0 14px #11efad}
+.stop span{top:23px;font-weight:bold}.here span{color:var(--g)}
+section{display:grid;grid-template-columns:170px minmax(220px,1fr) auto;gap:1.6vw;padding-block:15px;min-height:139px}
+#info{padding-left:24px;border-color:#2b4258}h2{letter-spacing:-.6px}
+#drive{gap:7px;padding:10px;background:#112238;border:1px solid #293e57;border-radius:11px}
+#drive button{height:73px;min-width:76px;border-width:1px 1px 4px;background:#21364e}
+#drive .go{background:#41efae}#drive .red{background:#482738}
+#drive #brake{background:#594125;border-color:#92612f;color:#ffd38c;border-bottom-color:#251c15}
+#drive #stop{margin-left:14px}
+#speed{font-variant-numeric:tabular-nums}
+footer{height:37px;font-size:12px}
+#mode{color:var(--g)}#state{font-weight:bold}
+@media(max-width:1020px){section{grid-template-columns:125px 1fr;gap:10px;min-height:0;padding-block:10px}#drive{grid-column:1/-1;padding:6px}#drive button{min-width:0;height:59px}#info{padding-left:14px}header{height:60px}}
+@media(max-width:660px){#drive{padding:4px;gap:3px}#drive #stop{margin-left:3px}#drive button{height:52px}#map,#help{margin:0}nav{gap:2px}#track{height:66px}footer{height:32px;font-size:10px}#clock,#badge{top:3%}header strong{font-size:14px}header small{font-size:8px}#logo{max-width:26px}nav button{min-width:27px;padding:2px}nav svg{width:17px}section{grid-template-columns:108px 1fr}#meter{width:98px}#next{font-size:10px}#info h2{font-size:15px}main{min-height:225px}}
+</style>
+<header><canvas id=logo width=20 height=22 style="width:38px"></canvas><div><strong>DHAKA METRO</strong><small>Made by Shoaib</small></div><nav></nav></header>
+<main><canvas id=world></canvas><div id=badge><b>MRT 6</b> │ <span id=place></span></div><div id=clock></div></main>
+<div id=track></div>
+<section><div><label>Speed</label><span id=speed>00</span> km/h<div id=meter></div></div><div id=info><label id=next></label><h2 id=dest></h2><div id=state></div></div><div class=row id=drive></div></section>
+<footer><span id=direction></span><span class=optional>W / S &nbsp; Power & brake　 D &nbsp; Doors　 H &nbsp; Horn　 Space &nbsp; Emergency</span><span id=mode></span></footer>
+<dialog id=panel><button id=close>✕</button><h2 id=title></h2><div id=body></div></dialog>
+<script src=game.js></script><script src=details.js></script><script src=art.js></script></html>
